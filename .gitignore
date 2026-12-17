@@ -1,0 +1,7 @@
+myenv/
+.myenv/
+
+.env
+
+__pycache__/
+*.__pyc 
